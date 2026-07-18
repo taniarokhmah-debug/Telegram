@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Pengaturan - Telegram</title>
+ <style>
+ body{
+ font-family: Arial;
+ margin:0;
+ background-color:#ffffff;
+ color:#222;
+ }
+ header{
+ background-color:#0088cc;
+ color:white;
+ text-align:center;
+ padding:30px;
+ }
+.menu{
+background-color:#ffffff;
+border-bottom:3px solid #0088cc;
+text-align:center;
+padding:15px;
+}
+.menu a{
+color:#0088cc;
+text-decoration:none;
+padding:15px 25px;
+font-weight:bold;
+}
+.menu a:hover{
+background-color:#0088cc;
+color:white;
+border-radius:20px;
+}
+ .content{
+ width:80%;
+ float:left;
+ padding:20px;
+ box-sizing:border-box;
+ }
+ footer{
+ clear:both; background:#0088cc;
+ color:white;
+ text-align:center;
+ padding:15px;
+ }
+ #judul{
+ color:#0088cc;
+ }
+ .akun-singkat{
+ display:flex;
+ align-items:center;
+ gap:15px;
+ padding:15px;
+ background-color:#f2faff;
+ border:1px solid #0088cc;
+ border-radius:8px;
+ margin-bottom:20px;
+ }
+ .avatar-akun{
+ width:55px;
+ height:55px;
+ border-radius:50%;
+ background:linear-gradient(135deg,#0088cc,#66c2ff);
+ color:white;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-weight:bold;
+ font-size:20px;
+ flex-shrink:0;
+ }
+ .akun-singkat .nama{
+ font-weight:bold;
+ font-size:16px;
+ }
+ .akun-singkat .username{
+ font-size:13px;
+ color:#0088cc;
+ }
+ .grup-pengaturan{
+ border:1px solid #ddd;
+ border-radius:8px;
+ overflow:hidden;
+ margin-bottom:20px;
+ }
+ .item-pengaturan{
+ display:flex;
+ align-items:center;
+ gap:15px;
+ padding:14px 15px;
+ border-bottom:1px solid #eee;
+ }
+ .item-pengaturan:last-child{
+ border-bottom:none;
+ }
+ .item-pengaturan:hover{
+ background-color:#f2faff;
+ }
+ .ikon-pengaturan{
+ width:36px;
+ height:36px;
+ border-radius:8px;
+ background-color:#0088cc;
+ color:white;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:18px;
+ flex-shrink:0;
+ }
+ .teks-pengaturan{
+ flex-grow:1;
+ }
+ .teks-pengaturan .judul-item{
+ font-weight:bold;
+ font-size:14px;
+ color:#222;
+ }
+ .teks-pengaturan .subteks-item{
+ font-size:12px;
+ color:#888;
+ }
+ .panah{
+ color:#bbb;
+ font-size:18px;
+ }
+ .toggle{
+ position:relative;
+ width:44px;
+ height:24px;
+ flex-shrink:0;
+ }
+ .toggle input{
+ opacity:0;
+ width:0;
+ height:0;
+ }
+ .toggle-slider{
+ position:absolute;
+ cursor:pointer;
+ top:0; left:0; right:0; bottom:0;
+ background-color:#ccc;
+ border-radius:24px;
+ transition:0.3s;
+ }
+ .toggle-slider:before{
+ content:"";
+ position:absolute;
+ width:18px;
+ height:18px;
+ left:3px;
+ bottom:3px;
+ background-color:white;
+ border-radius:50%;
+ transition:0.3s;
+ }
+ .toggle input:checked + .toggle-slider{
+ background-color:#0088cc;
+ }
+ .toggle input:checked + .toggle-slider:before{
+ transform:translateX(20px);
+ }
+ </style>
+</head>
+<body>
+<header>
+<h1>Telegram</h1>
+<p>Pesan Cepat. Aman. Bebas.</p>
+</header>
+<div class="menu">
+<h3>Menu</h3>
+<a href="index.html">Obrolan</a>
+<a href="kontak.html">Kontak</a>
+<a href="pengaturan.html">Pengaturan</a>
+<a href="profil.html">Profil</a></div>
+<div class="content">
+<h2 id="judul">Pengaturan</h2>
+
+<div class="akun-singkat">
+<div class="avatar-akun">T</div>
+<div>
+<div class="nama">Tania Rokhmah</div>
+<div class="username">@tania_rokhmah</div>
+</div>
+</div>
+
+<div class="grup-pengaturan">
+<div class="item-pengaturan">
+<div class="ikon-pengaturan">🔔</div>
+<div class="teks-pengaturan">
+<div class="judul-item">Notifikasi dan Suara</div>
+<div class="subteks-item">Pesan, grup, dan channel</div>
+</div>
+<label class="toggle">
+<input type="checkbox" checked>
+<span class="toggle-slider"></span>
+</label>
+</div>
+
+<div class="item-pengaturan">
+<div class="ikon-pengaturan">🔒</div>
+<div class="teks-pengaturan">
+<div class="judul-item">Privasi dan Keamanan</div>
+<div class="subteks-item">Blokir kontak, verifikasi 2 langkah</div>
+</div>
+<span class="panah">›</span>
+</div>
+
+<div class="item-pengaturan">
+<div class="ikon-pengaturan">💾</div>
+<div class="teks-pengaturan">
+<div class="judul-item">Data dan Penyimpanan</div>
+<div class="subteks-item">Unduh otomatis, penggunaan jaringan</div>
+</div>
+<span class="panah">›</span>
+</div>
+
+<div class="item-pengaturan">
+<div class="ikon-pengaturan">🎨</div>
+<div class="teks-pengaturan">
+<div class="judul-item">Tampilan</div>
+<div class="subteks-item">Tema, ukuran teks, wallpaper obrolan</div>
+</div>
+<span class="panah">›</span>
+</div>
+
+<div class="item-pengaturan">
+<div class="ikon-pengaturan">🌙</div>
+<div class="teks-pengaturan">
+<div class="judul-item">Mode Gelap</div>
+<div class="subteks-item">Aktifkan tampilan gelap</div>
+</div>
+<label class="toggle">
+<input type="checkbox">
+<span class="toggle-slider"></span>
+</label>
+</div>
+
+<div class="item-pengaturan">
+<div class="ikon-pengaturan">🌐</div>
+<div class="teks-pengaturan">
+<div class="judul-item">Bahasa</div>
+<div class="subteks-item">Bahasa Indonesia</div>
+</div>
+<span class="panah">›</span>
+</div>
+</div>
+
+<div class="grup-pengaturan">
+<div class="item-pengaturan">
+<div class="ikon-pengaturan">❓</div>
+<div class="teks-pengaturan">
+<div class="judul-item">Bantuan</div>
+</div>
+<span class="panah">›</span>
+</div>
+<div class="item-pengaturan">
+<div class="ikon-pengaturan">🚪</div>
+<div class="teks-pengaturan">
+<div class="judul-item" style="color:#e53935;">Keluar Akun</div>
+</div>
+</div>
+</div>
+
+</div>
+<footer>
+Copyright © 2026 Telegram Clone Page - Universitas Sapta Mandiri
+</footer>
+</body>
+</html>

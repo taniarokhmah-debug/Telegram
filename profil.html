@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Profil - Telegram</title>
+ <style>
+ body{
+ font-family: Arial;
+ margin:0;
+ background-color:#ffffff;
+ color:#222;
+ }
+ header{
+ background-color:#0088cc;
+ color:white;
+ text-align:center;
+ padding:30px;
+ }
+.menu{
+background-color:#ffffff;
+border-bottom:3px solid #0088cc;
+text-align:center;
+padding:15px;
+}
+.menu a{
+color:#0088cc;
+text-decoration:none;
+padding:15px 25px;
+font-weight:bold;
+}
+.menu a:hover{
+background-color:#0088cc;
+color:white;
+border-radius:20px;
+}
+ .content{
+ width:80%;
+ float:left;
+ padding:20px;
+ box-sizing:border-box;
+ }
+ footer{
+ clear:both; background:#0088cc;
+ color:white;
+ text-align:center;
+ padding:15px;
+ }
+ .profil-header{
+ display:flex;
+ align-items:center;
+ gap:40px;
+ padding:20px 0;
+ border-bottom:1px solid #ddd;
+ flex-wrap:wrap;
+ }
+ .foto-profil{
+ width:120px;
+ height:120px;
+ border-radius:50%;
+ background:linear-gradient(135deg,#0088cc,#66c2ff);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ color:white;
+ font-size:40px;
+ font-weight:bold;
+ flex-shrink:0;
+ }
+ .info-profil h2{
+ margin:0 0 10px 0;
+ color:#222;
+ }
+ .bio{
+ font-size:14px;
+ color:#444;
+ max-width:400px;
+ }
+ .tombol-ikuti{
+ background-color:#0088cc;
+ color:white;
+ border:none;
+ padding:8px 20px;
+ border-radius:6px;
+ cursor:pointer;
+ margin-top:10px;
+ font-weight:bold;
+ }
+ .tombol-ikuti:hover{
+ background-color:#006699;
+ }
+ .grid-postingan{
+ display:grid;
+ grid-template-columns:repeat(3, 1fr);
+ gap:5px;
+ margin-top:20px;
+ }
+ .postingan{
+ aspect-ratio:1/1;
+ background:linear-gradient(135deg,#e6f4fb,#b3e0f7);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ color:#0088cc;
+ font-size:14px;
+ font-weight:bold;
+ text-align:center;
+ padding:10px;
+ border-radius:4px;
+ }
+ </style>
+</head>
+<body>
+<header>
+<h1>Telegram</h1>
+<p>Pesan Cepat. Aman. Bebas.</p>
+</header>
+<div class="menu">
+<h3>Menu</h3>
+<a href="index.html">Obrolan</a>
+<a href="kontak.html">Kontak</a>
+<a href="pengaturan.html">Pengaturan</a>
+<a href="profil.html">Profil</a></div>
+<div class="content">
+
+<div class="profil-header">
+<div class="foto-profil">T</div>
+<div class="info-profil">
+<h2>Tania Rokhmah</h2>
+<p style="color:#0088cc;margin:2px 0 10px 0;">@tania_rokhmah</p>
+<p class="bio">
+📱 +62 812-xxxx-xxxx<br>
+Mahasiswa Ilmu Komputer | Universitas Sapta Mandiri<br>
+🟢 Terakhir dilihat baru saja
+</p>
+<button class="tombol-ikuti">Kirim Pesan</button>
+</div>
+</div>
+
+<div style="margin-top:25px;">
+<h3 style="color:#0088cc;">Grup yang Sama</h3>
+<div class="grid-postingan">
+<div class="postingan">Kelas ILKOM A1</div>
+<div class="postingan">Pemrograman Web</div>
+<div class="postingan">Cloud Computing</div>
+</div>
+</div>
+
+</div>
+<footer>
+Copyright © 2026 Telegram Clone Page - Universitas Sapta Mandiri
+</footer>
+</body>
+</html>
